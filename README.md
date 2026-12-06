@@ -1,6 +1,6 @@
-# Generalized Nash Equilibrium Network for Image Deblurring- Official Pytorch Implementation
+# A Generalized Nash Game-Inspired Network with Denoising Feedback for Non-Blind Image Deblurring
 This repository provides the official PyTorch implementation of the following paper:
-Generalized Nash Equilibrium Network for Image Deblurring
+A Generalized Nash Game-Inspired Network with Denoising Feedback for Non-Blind Image Deblurring
 
-More experimental results and pre trained models will be released after the article is published.
+We will release the PyTorch training and testing code and the pretrained model weights in this repository upon acceptance of the paper.
 
